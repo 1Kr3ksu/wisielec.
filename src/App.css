@@ -1,0 +1,43 @@
+.app {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.word {
+  font-size: 2rem;
+  letter-spacing: 10px;
+  margin: 20px 0;
+}
+
+.letter {
+  display: inline-block;
+  width: 20px;
+}
+
+.keyboard {
+  margin-top: 20px;
+}
+
+.keyboard button {
+  margin: 5px;
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.win {
+  color: green;
+  font-size: 1.5rem;
+}
+
+.lose {
+  color: red;
+  font-size: 1.5rem;
+}
+
+.restart {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+}
